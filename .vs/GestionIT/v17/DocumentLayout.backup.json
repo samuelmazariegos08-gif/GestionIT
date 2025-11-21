@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|c:\\users\\samuel m\\desktop\\top green\\gestionit\\gestionit\\service\\correoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|solutionrelative:gestionit\\service\\correoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|c:\\users\\samuel m\\desktop\\top green\\gestionit\\gestionit\\interfaces\\icorreoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|solutionrelative:gestionit\\interfaces\\icorreoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|c:\\users\\samuel m\\desktop\\top green\\gestionit\\gestionit\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|solutionrelative:gestionit\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|c:\\users\\samuel m\\desktop\\top green\\gestionit\\gestionit\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA6E7EE-B071-4771-9D1B-466632DBD7C3}|GestionIT\\GestionIT.csproj|solutionrelative:gestionit\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICorreoServicio.cs",
+              "DocumentMoniker": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Interfaces\\ICorreoServicio.cs",
+              "RelativeDocumentMoniker": "GestionIT\\Interfaces\\ICorreoServicio.cs",
+              "ToolTip": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Interfaces\\ICorreoServicio.cs",
+              "RelativeToolTip": "GestionIT\\Interfaces\\ICorreoServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:40:41.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CorreoServicio.cs",
+              "DocumentMoniker": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Service\\CorreoServicio.cs",
+              "RelativeDocumentMoniker": "GestionIT\\Service\\CorreoServicio.cs",
+              "ToolTip": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Service\\CorreoServicio.cs",
+              "RelativeToolTip": "GestionIT\\Service\\CorreoServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:40:10.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "GestionIT\\Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "GestionIT\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:15:21.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "GestionIT\\Controllers\\PersonasController.cs",
+              "ToolTip": "C:\\Users\\Samuel M\\Desktop\\Top Green\\GestionIT\\GestionIT\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "GestionIT\\Controllers\\PersonasController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:15:09.413Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
